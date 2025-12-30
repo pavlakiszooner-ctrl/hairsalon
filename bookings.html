@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your hair salon appointment online">
+    <title>Book Appointment - Salon Elite</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <nav class="main-nav">
+                <a href="index.html" class="logo">Salon Elite</a>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="bookings.html" class="active">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Book Your Appointment</h1>
+                <p>Fill out the form below and we'll confirm your booking</p>
+            </div>
+        </section>
+
+        <section class="booking-section">
+            <div class="container">
+                <div class="booking-widget">
+                    <form id="bookingForm" class="booking-form" novalidate>
+                        <div class="form-group">
+                            <label for="clientName">Full Name *</label>
+                            <input 
+                                type="text" 
+                                id="clientName" 
+                                name="clientName" 
+                                required
+                                aria-required="true"
+                                aria-describedby="clientName-error"
+                            >
+                            <span class="error-message" id="clientName-error" role="alert"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="clientEmail">Email Address *</label>
+                            <input 
+                                type="email" 
+                                id="clientEmail" 
+                                name="clientEmail" 
+                                required
+                                aria-required="true"
+                                aria-describedby="clientEmail-error"
+                            >
+                            <span class="error-message" id="clientEmail-error" role="alert"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="clientPhone">Phone Number *</label>
+                            <input 
+                                type="tel" 
+                                id="clientPhone" 
+                                name="clientPhone" 
+                                placeholder="(555) 123-4567"
+                                required
+                                aria-required="true"
+                                aria-describedby="clientPhone-error"
+                            >
+                            <span class="error-message" id="clientPhone-error" role="alert"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="serviceType">Service *</label>
+                            <select 
+                                id="serviceType" 
+                                name="serviceType" 
+                                required
+                                aria-required="true"
+                                aria-describedby="serviceType-error"
+                            >
+                                <option value="">Select a service</option>
+                                <option value="womens-cut">Women's Haircut - $65</option>
+                                <option value="mens-cut">Men's Haircut - $45</option>
+                                <option value="childrens-cut">Children's Haircut - $35</option>
+                                <option value="full-color">Full Color - $120+</option>
+                                <option value="highlights">Highlights - $140+</option>
+                                <option value="balayage">Balayage - $180+</option>
+                                <option value="blowout">Blowout - $55</option>
+                                <option value="updo">Updo - $85</option>
+                                <option value="bridal">Bridal Styling - $150+</option>
+                                <option value="deep-conditioning">Deep Conditioning - $45</option>
+                                <option value="keratin">Keratin Treatment - $250+</option>
+                                <option value="scalp-treatment">Scalp Treatment - $65</option>
+                            </select>
+                            <span class="error-message" id="serviceType-error" role="alert"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="appointmentDate">Preferred Date *</label>
+                                <input 
+                                    type="date" 
+                                    id="appointmentDate" 
+                                    name="appointmentDate" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="appointmentDate-error"
+                                >
+                                <span class="error-message" id="appointmentDate-error" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="appointmentTime">Preferred Time *</label>
+                                <select 
+                                    id="appointmentTime" 
+                                    name="appointmentTime" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="appointmentTime-error"
+                                >
+                                    <option value="">Select a time</option>
+                                    <option value="09:00">9:00 AM</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="13:00">1:00 PM</option>
+                                    <option value="14:00">2:00 PM</option>
+                                    <option value="15:00">3:00 PM</option>
+                                    <option value="16:00">4:00 PM</option>
+                                    <option value="17:00">5:00 PM</option>
+                                    <option value="18:00">6:00 PM</option>
+                                </select>
+                                <span class="error-message" id="appointmentTime-error" role="alert"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="notes">Additional Notes</label>
+                            <textarea 
+                                id="notes" 
+                                name="notes" 
+                                rows="4"
+                                placeholder="Any special requests or information we should know?"
+                            ></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Request Appointment</button>
+                        </div>
+
+                        <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Salon Elite</h3>
+                    <p>Professional hair care since 2010</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Hours</h3>
+                    <p>Mon-Fri: 9am - 7pm<br>Sat: 9am - 6pm<br>Sun: 10am - 5pm</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>123 Style Avenue<br>Phone: (555) 123-4567<br>info@salonelite.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Salon Elite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="js/bookings.js"></script>
+</body>
+</html>

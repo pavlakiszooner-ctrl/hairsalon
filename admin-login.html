@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Admin Login - Salon Elite</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-body">
+    <main class="login-container">
+        <div class="login-card">
+            <div class="login-header">
+                <h1>Admin Access</h1>
+                <p>Salon Elite Dashboard</p>
+            </div>
+
+            <form id="loginForm" class="login-form" novalidate>
+                <div class="form-group">
+                    <label for="adminPassword">Password</label>
+                    <input 
+                        type="password" 
+                        id="adminPassword" 
+                        name="adminPassword" 
+                        required
+                        aria-required="true"
+                        aria-describedby="adminPassword-error"
+                        autocomplete="current-password"
+                    >
+                    <span class="error-message" id="adminPassword-error" role="alert"></span>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary btn-block">Login</button>
+                </div>
+
+                <div class="form-message" id="loginMessage" role="status" aria-live="polite"></div>
+            </form>
+
+            <div class="login-footer">
+                <p class="demo-info">Demo password: <code>admin2025</code></p>
+                <a href="index.html" class="back-link">← Back to website</a>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="js/admin-login.js"></script>
+</body>
+</html>
